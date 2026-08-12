@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oasis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="page-shell">
+        <header class="hero">
+            <div>
+                <h1>Oasis</h1>
+                <p class="tagline">Your true music companion</p>
+            </div>
+            <div class="hero-status">
+                <p id="status">Checking for MIDI devices...</p>
+                <div id="device-list"></div>
+            </div>
+        </header>
+
+        <section class="summary-grid">
+            <article class="summary-card">
+                <h2>Last MIDI Event</h2>
+                <div class="event-row"><span>Note</span><strong id="note-name">-</strong></div>
+                <div class="event-row"><span>MIDI number</span><strong id="note-number">-</strong></div>
+                <div class="event-row"><span>Velocity</span><strong id="note-velocity">-</strong></div>
+                <div class="event-row"><span>Type</span><strong id="note-type">-</strong></div>
+            </article>
+
+            <article class="summary-card practice-summary">
+                <h2>Practice status</h2>
+                <p id="pattern-name">Pattern: -</p>
+                <p id="pattern-progress">Expected note: -</p>
+                <p id="match-result"></p>
+                <p id="stats">Correct: 0 / 0</p>
+            </article>
+        </section>
+
+        <section class="pattern-section">
+            <div class="pattern-header">
+                <div>
+                    <h2>Patterns</h2>
+                    <p>Choose a pattern and start practicing.</p>
+                </div>
+                <div class="pattern-header-actions">
+                    <button id="restart-button" type="button">Restart Pattern</button>
+                    <button id="next-pattern-button" type="button">Next Pattern</button>
+                </div>
+            </div>
+
+            <div class="practice-box">
+                <h3>Play this sequence</h3>
+                <div id="pattern-display" class="pattern-display"></div>
+            </div>
+
+            <div id="pattern-list" class="pattern-grid"></div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
